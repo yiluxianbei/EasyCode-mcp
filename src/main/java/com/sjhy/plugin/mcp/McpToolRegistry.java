@@ -1,5 +1,10 @@
 package com.sjhy.plugin.mcp;
 
+import com.sjhy.plugin.mcp.tools.CopyTemplateGroupTool;
+import com.sjhy.plugin.mcp.tools.CreateTemplateGroupTool;
+import com.sjhy.plugin.mcp.tools.CreateTemplateTool;
+import com.sjhy.plugin.mcp.tools.DeleteTemplateGroupTool;
+import com.sjhy.plugin.mcp.tools.DeleteTemplateTool;
 import com.sjhy.plugin.mcp.tools.GenerateCodeTool;
 import com.sjhy.plugin.mcp.tools.GetGlobalConfigTool;
 import com.sjhy.plugin.mcp.tools.GetTemplateTool;
@@ -8,7 +13,9 @@ import com.sjhy.plugin.mcp.tools.ListTablesTool;
 import com.sjhy.plugin.mcp.tools.ListTemplatesTool;
 import com.sjhy.plugin.mcp.tools.PreviewCodeTool;
 import com.sjhy.plugin.mcp.tools.RefreshVfsTool;
+import com.sjhy.plugin.mcp.tools.RenameTemplateGroupTool;
 import com.sjhy.plugin.mcp.tools.TableDetailTool;
+import com.sjhy.plugin.mcp.tools.UpdateTemplateTool;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -35,6 +42,13 @@ public class McpToolRegistry {
         register(new TableDetailTool());
         register(new ListTemplatesTool());
         register(new GetTemplateTool());
+        register(new CreateTemplateTool());
+        register(new UpdateTemplateTool());
+        register(new DeleteTemplateTool());
+        register(new CreateTemplateGroupTool());
+        register(new CopyTemplateGroupTool());
+        register(new RenameTemplateGroupTool());
+        register(new DeleteTemplateGroupTool());
         register(new GetGlobalConfigTool());
         register(new PreviewCodeTool());
         register(new GenerateCodeTool());

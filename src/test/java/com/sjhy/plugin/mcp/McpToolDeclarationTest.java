@@ -38,7 +38,7 @@ public class McpToolDeclarationTest {
         Map<String, Object> result = (Map<String, Object>) response.get("result");
         @SuppressWarnings("unchecked")
         List<Map<String, Object>> tools = (List<Map<String, Object>>) result.get("tools");
-        assertEquals(7, tools.size());
+        assertEquals(16, tools.size());
         for (Map<String, Object> tool : tools) {
             String name = String.valueOf(tool.get("name"));
             @SuppressWarnings("unchecked")
